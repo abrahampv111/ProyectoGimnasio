@@ -1,0 +1,13 @@
+# Archivos compilados de Java
+bin/
+*.class
+
+# Conector JDBC descargado
+lib/*.jar
+
+# Configuracion local de VS Code
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db

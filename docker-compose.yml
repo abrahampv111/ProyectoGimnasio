@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql-gym
+    environment:
+      MYSQL_ROOT_PASSWORD: secreta
+      MYSQL_DATABASE: ProyectoGimnasio
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_gym_data:/var/lib/mysql
+      - ./sql/proyecto_gimnasio.sql:/docker-entrypoint-initdb.d/01_proyecto_gimnasio.sql
+
+volumes:
+  mysql_gym_data:
